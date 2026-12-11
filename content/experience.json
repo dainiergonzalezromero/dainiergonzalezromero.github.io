@@ -11,19 +11,19 @@
     "items": [
       {
         "start": 2026, "end": "present", "color": "#ff3228",
-        "what": {"es": "Experto invitado · Máster de Formación Permanente en Inteligencia Artificial Aplicada (online)", "en": "Guest expert · Master's in Applied Artificial Intelligence (online)"},
+        "what": {"es": "Experto Invitado · Máster de Formación Permanente en Inteligencia Artificial Aplicada (online)", "en": "Guest Expert · Master's in Applied Artificial Intelligence (online)"},
         "where": "[Universidad Europea de Madrid (UEM)](https://universidadeuropea.com/en/master-artificial-intelligence-online/)",
-        "details": {"es": "Curso 2026/27 · Área de especialización: IA", "en": "2026/27 academic year · Specialization area: AI"}
+        "details": {"es": "Curso 2026/27 · Área de Especialización: IA", "en": "2026/27 Academic year · Specialization Area: AI"}
       },
       {
         "start": 2025, "end": "present", "color": "#1f3a93",
-        "what": {"es": "Ayudante de docencia", "en": "Teaching assistant"},
+        "what": {"es": "Ayudante de Docencia 'A'", "en": "Teaching Assistant 'A'"},
         "where": "[Universidad Nacional del Sur (UNS)](https://servicios.uns.edu.ar/wwwuns/personal/fichas/ficha.asp?a_=G1N4=7ID=16)",
-        "details": {"es": "Tecnicatura Universitaria en Sistemas Electrónicos Industriales Inteligentes · Técnicas de Diseño Digital · Fundamentos de Redes de Datos", "en": "Intelligent Industrial Electronic Systems programme · Digital Design Techniques · Fundamentals of Data Networks"}
+        "details": {"es": "Tecnicatura Universitaria en Sistemas Electrónicos Industriales Inteligentes · Técnicas de Diseño Digital · Fundamentos de Redes de Datos T", "en": "Intelligent Industrial Electronic Systems programme · Digital Design Techniques · Fundamentals of Data Networks T"}
       },
       {
         "start": 2024, "end": "present", "color": "#0a7fc2",
-        "what": {"es": "Becario doctoral", "en": "Doctoral fellow"},
+        "what": {"es": "Becario Doctoral", "en": "Doctoral Fellow"},
         "where": "CONICET · ICIC (UNS–CONICET) · DIEC"
       },
       {
@@ -33,7 +33,7 @@
       },
       {
         "start": 2017, "end": 2021, "color": "#2e7d32",
-        "what": {"es": "Ayudante de docencia", "en": "Teaching assistant"},
+        "what": {"es": "Ayudante de Docencia 'B'", "en": "Teaching Assistant 'B'"},
         "where": "Universidad de Oriente (UO), Cuba",
         "details": {"es": "Física II · Electrónica Analógica I, II y III", "en": "Physics II · Analog Electronics I, II and III"}
       }
@@ -48,13 +48,13 @@
         "start": 2024, "end": "ongoing", "color": "#1f3a93",
         "what": {"es": "Doctorado en Ingeniería", "en": "PhD in Engineering"},
         "where": "UNS · ICIC–CONICET",
-        "details": {"es": "Ecosistemas digitales para la IoT cognitiva: las SDN como herramienta de planificación. Dir.: Dr. Rodrigo M. Santos.", "en": "Digital ecosystems for the Cognitive IoT: SDN as a planning tool. Advisor: Dr. Rodrigo M. Santos."}
+        "details": {"es": "Ecosistemas Digitales para la IoT Cognitiva: las SDN como herramienta de planificación. Dir.: Dr. Rodrigo M. Santos.", "en": "Digital Ecosystems for the Cognitive IoT: SDN as a planning tool. Advisor: Dr. Rodrigo M. Santos."}
       },
       {
         "start": 2023, "end": "ongoing", "color": "#2e7d32",
         "what": {"es": "Maestría en Ingeniería Biomédica", "en": "MSc in Biomedical Engineering"},
         "where": "UO, Cuba",
-        "details": {"es": "Clasificación de señales sEMG con redes convolucionales sobre imágenes de la transformada wavelet.", "en": "sEMG classification with convolutional networks on wavelet-transform images."}
+        "details": {"es": "Clasificación de señales sEMG con Redes Convolucionales sobre imágenes de la Transformada Wavelet.", "en": "sEMG Classification with Convolutional Networks on Wavelet-Transform Images."}
       },
       {
         "start": 2016, "end": 2021, "color": "#2e7d32",
