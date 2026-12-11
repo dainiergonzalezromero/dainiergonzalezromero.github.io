@@ -1,0 +1,26 @@
+{
+  "name": "Dainier González Romero",
+  "url": "https://dainiergonzalezromero.github.io/",
+  "email": "dainier.gonzalez@cs.uns.edu.ar",
+  "image": "assets/img/profile.jpg",
+  "theme_color": "#002a8f",
+  "google_site_verification": "dstIu3s-8UFde_y1LSu0nnfXApPzEWDLtc8DrYnBWJE",
+  "copyright_year": 2026,
+
+  "nav": [
+    {"page": "index",        "label": {"es": "Inicio", "en": "Home"}},
+    {"page": "news",         "label": {"es": "Noticias", "en": "News"}},
+    {"page": "projects",     "label": {"es": "Proyectos", "en": "Projects"}},
+    {"page": "publications", "label": {"es": "Publicaciones", "en": "Publications"}},
+    {"page": "experience",   "label": {"es": "Docencia y Experiencia", "en": "Teaching & Experience"}}
+  ],
+
+  "social": [
+    {"name": "GitHub",         "url": "https://github.com/dainiergonzalezromero",                          "icon": "fab fa-github"},
+    {"name": "Google Scholar", "short": "Scholar", "url": "https://scholar.google.com/citations?user=GxNog-MAAAAJ",           "icon": "fas fa-graduation-cap", "contact_icon": "ai ai-google-scholar"},
+    {"name": "ORCID",          "url": "https://orcid.org/0000-0002-2932-4389",                            "icon": "fab fa-orcid"},
+    {"name": "LinkedIn",       "url": "https://www.linkedin.com/in/dainier-gonz%C3%A1lez-romero-b3656417a/", "icon": "fab fa-linkedin-in"}
+  ],
+
+  "footer_links": ["GitHub", "ORCID", "Google Scholar"]
+}

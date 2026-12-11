@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "title": "Publicaciones — Dainier González Romero",
+    "description": "Publications of Dainier González Romero: Software-Defined Wireless Networks, Real-Time IoT Scheduling, IoT Systems and Machine Learnign and Deep Learning for Biomedical Signals."
+  },
+  "subtitle": {"es": "Artículos en revistas y congresos, con su DOI y enlace.", "en": "Journal and conference papers, with their DOI and link."},
+
+  "scholar": {
+    "url": "https://scholar.google.com/citations?user=GxNog-MAAAAJ",
+    "as_of": "2026-12",
+    "citations": 29,
+    "h_index": 3,
+    "i10_index": 1,
+    "citations_per_year": {"2022": 3, "2023": 4, "2024": 4, "2025": 14, "2026": 4}
+  },
+
+  "orcid": "https://orcid.org/0000-0002-2932-4389",
+
+  "papers": [
+    {
+      "year": "preprint",
+      "title": "Allocating and Scheduling Tasks of Real-Time IoT Systems in the Cloud",
+      "authors": "**D. González Romero**, M. Micheletto, G. Eggly, S. F. Ochoa, R. M. Santos",
+      "venue": "Submitted to Elsevier",
+      "url": "https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/",
+      "color": "#e9711c"
+    },
+    {
+      "year": 2026,
+      "title": "Context-Aware Software-Defined Wireless Networks: An AI-Based Approach to Deal with QoS",
+      "authors": "**D. González Romero**, S. F. Ochoa, R. M. Santos",
+      "venue": "Future Internet, 18(3), 162",
+      "url": "https://www.mdpi.com/3797186",
+      "doi": "10.3390/fi18030162",
+      "citations": 2,
+      "color": "#3d6bb3"
+    },
+    {
+      "year": 2025,
+      "title": "An Implementation of Software Defined Wireless Networks to Support IoT Applications",
+      "authors": "**D. González Romero**, S. F. Ochoa, R. Santos",
+      "venue": "2025 LI Latin American Computer Conference (CLEI), pp. 1–4",
+      "url": "https://ieeexplore.ieee.org/document/11420484",
+      "doi": "10.1109/CLEI67442.2025.11420484",
+      "color": "#00629b"
+    },
+    {
+      "year": 2025,
+      "title": "Design of an IoT System to Monitor the Groundwater from the Water Table",
+      "authors": "D. Coletto Gallego, G. Eggly, R. Pérez, **D. González Romero**, J. Vanzolini, R. Santos, S. F. Ochoa",
+      "venue": "UCAmI 2025 · Lecture Notes in Networks and Systems (Springer), pp. 419–430",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-16992-1_40",
+      "doi": "10.1007/978-3-032-16992-1_40",
+      "color": "#c98200"
+    },
+    {
+      "year": 2025,
+      "title": "Software Defined Wireless Networks Considering QoS",
+      "authors": "**D. González Romero**",
+      "venue": "Revista Abierta de Informática Aplicada (RAIA), 9(1), pp. 78–101",
+      "url": "https://raia.revistasuai.ar/index.php/raia/article/view/228",
+      "doi": "10.59471/raia2025228",
+      "color": "#0f8b8d"
+    },
+    {
+      "year": 2024,
+      "title": "Feature extraction of EEG signals in the time-frequency domain of rehabilitation task for motor imagery brain-computer interface in upper limbs",
+      "venue": "Journal of Theoretical and Applied Information Technology (JATIT), 102(14)",
+      "url": "https://www.jatit.org/volumes/Vol102No14/17Vol102No14.pdf",
+      "citations": 4,
+      "color": "#6b5fb5"
+    },
+    {
+      "year": 2024,
+      "title": "Detection of myocardial infarction using multi-lead ECG and a deep CNN model",
+      "authors": "D. F. Bermeo Cuenca, R. Rodríguez Serrezuela, **D. González Romero**",
+      "venue": "2024 IEEE VII AmITIC, pp. 1–5",
+      "url": "https://ieeexplore.ieee.org/document/10747607",
+      "doi": "10.1109/AmITIC62658.2024.10747607",
+      "citations": 9,
+      "color": "#00629b"
+    },
+    {
+      "year": 2022,
+      "title": "DiRES: Directorio de Revistas Estudiantiles en Salud",
+      "venue": "Revista 16 de Abril · App on Zenodo",
+      "url": "https://rev16deabril.sld.cu/index.php/16_04/article/view/1706",
+      "doi": "10.5281/zenodo.7484311",
+      "citations": 2,
+      "color": "#c2185b"
+    },
+    {
+      "year": 2020,
+      "title": "Exoesqueleto robótico para la rehabilitación del miembro superior del paciente hemipléjico",
+      "authors": "L. Broche-Vázquez, M. Torres-Quezada, D. Milanés-Hermosilla, **D. González-Romero**, R. Rodríguez-Serrezuela, R. Sagaró-Zamora",
+      "venue": "Ingeniería Mecánica, 23(3), e608",
+      "url": "https://ingenieriamecanica.cujae.edu.cu/index.php/revistaim/article/view/637",
+      "citations": 12,
+      "color": "#8c1d18"
+    }
+  ]
+}

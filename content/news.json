@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Noticias — Dainier González Romero",
+    "description": "News from Dainier González Romero: papers, talks, schools, teaching and awards."
+  },
+  "subtitle": {"es": "Papers, charlas, docencia y otras novedades, de la más reciente a la más antigua.", "en": "Papers, talks, teaching and other updates, newest first."},
+
+  "items": [
+    {
+      "date": "2027-01",
+      "type": "talk",
+      "text": {
+        "es": "Charla contribuida en la [*Joint ICTP-IAEA School on Detector Signal Processing and Edge AI for Nuclear Instrumentation*](https://indico.ictp.it/event/11410), organizada por el Centro Internacional de Física Teórica (ICTP), el Organismo Internacional de Energía Atómica (OIEA/IAEA) y el Instituto Balseiro en Bariloche: “Towards a Low-Cost Real-Time sEMG Hand Gesture Recognition Device for Myoelectric Prostheses Using Wavelet-Based CNNs on Edge Hardware”.",
+        "en": "Contributed talk at the [*Joint ICTP-IAEA School on Detector Signal Processing and Edge AI for Nuclear Instrumentation*](https://indico.ictp.it/event/11410), organized by the International Centre for Theoretical Physics (ICTP), the International Atomic Energy Agency (IAEA) and Instituto Balseiro in Bariloche: “Towards a Low-Cost Real-Time sEMG Hand Gesture Recognition Device for Myoelectric Prostheses Using Wavelet-Based CNNs on Edge Hardware”."
+      }
+    },
+    {
+      "date": "2026-12",
+      "type": "preprint",
+      "text": {
+        "es": "Enviamos a Elsevier “Allocating and Scheduling Tasks of Real-Time IoT Systems in the Cloud”: modelo de programación lineal entera, solución exacta con CPLEX y una heurística que planifica 3.000 tareas en menos de 4 minutos. [Ver el proyecto →](https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/)",
+        "en": "We submitted “Allocating and Scheduling Tasks of Real-Time IoT Systems in the Cloud” to Elsevier: an integer linear programming model, its exact solution with CPLEX and a heuristic that schedules 3,000 tasks in under 4 minutes. [See the project →](https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/)"
+      }
+    },
+    {
+      "date": "2026-11",
+      "type": "poster",
+      "text": {
+        "es": "Presenté el póster “Redes inalámbricas definidas por software conscientes del contexto: un enfoque basado en IA para gestionar la QoS” en la [II Escuela de Primavera en Deep Learning](https://primavera-dl.github.io/) del Instituto de Ciencias de la Computación (ICC, UBA–CONICET), Universidad de Buenos Aires (UBA). [Programa →](https://primavera-dl.github.io/schedule/)",
+        "en": "I presented the poster “Context-aware software-defined wireless networks: an AI-based approach to manage QoS” at the [2nd Spring School on Deep Learning](https://primavera-dl.github.io/) of the Institute of Computer Science (ICC, UBA–CONICET), University of Buenos Aires (UBA). [Programme →](https://primavera-dl.github.io/schedule/)"
+      }
+    },
+    {
+      "date": "2026-10",
+      "type": "teaching",
+      "color": "#ff3228",
+      "text": {
+        "es": "Me incorporé como experto invitado al [Máster de Formación Permanente en Inteligencia Artificial Aplicada (online)](https://universidadeuropea.com/en/master-artificial-intelligence-online/) de la Universidad Europea de Madrid (UEM), curso 2026/27.",
+        "en": "I joined the [Master's in Applied Artificial Intelligence (online)](https://universidadeuropea.com/en/master-artificial-intelligence-online/) at Universidad Europea de Madrid (UEM) as a guest expert, 2026/27 academic year."
+      }
+    },
+    {
+      "date": "2026-03",
+      "type": "paper",
+      "text": {
+        "es": "Publicamos “Context-Aware Software-Defined Wireless Networks: An AI-Based Approach to Deal with QoS” en *Future Internet* (MDPI). [Leer →](https://www.mdpi.com/3797186) · [Proyecto →](https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/)",
+        "en": "“Context-Aware Software-Defined Wireless Networks: An AI-Based Approach to Deal with QoS” is out in *Future Internet* (MDPI). [Read →](https://www.mdpi.com/3797186) · [Project →](https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/)"
+      }
+    },
+    {
+      "date": "2025-11",
+      "type": "paper",
+      "text": {
+        "es": "Participé en la International Conference on Ubiquitous Computing and Ambient Intelligence (UCAmI 2025), en Italia, y publicamos “Design of an IoT System to Monitor the Groundwater from the Water Table” (Springer). [Leer →](https://link.springer.com/chapter/10.1007/978-3-032-16992-1_40)",
+        "en": "I attended the International Conference on Ubiquitous Computing and Ambient Intelligence (UCAmI 2025) in Italy, and we published “Design of an IoT System to Monitor the Groundwater from the Water Table” (Springer). [Read →](https://link.springer.com/chapter/10.1007/978-3-032-16992-1_40)"
+      }
+    },
+    {
+      "date": "2025-10",
+      "type": "paper",
+      "text": {
+        "es": "Presenté “An Implementation of Software Defined Wireless Networks to Support IoT Applications” en la LI Conferencia Latinoamericana de Informática (CLEI 2025), en Chile. [IEEE Xplore →](https://ieeexplore.ieee.org/document/11420484)",
+        "en": "I presented “An Implementation of Software Defined Wireless Networks to Support IoT Applications” at the 51st Latin American Computer Conference (CLEI 2025) in Chile. [IEEE Xplore →](https://ieeexplore.ieee.org/document/11420484)"
+      }
+    },
+    {
+      "date": "2025-10",
+      "type": "award",
+      "text": {
+        "es": "Segundo lugar en el XVI Certamen de Trabajos Estudiantiles del XXIII Congreso Internacional en Innovación Tecnológica Informática (CIITI 2025).",
+        "en": "Second place in the 16th Student Paper Contest of the 23rd International Congress on Technological Innovation in Informatics (CIITI 2025)."
+      }
+    },
+    {
+      "date": "2025-03",
+      "type": "teaching",
+      "text": {
+        "es": "Comencé como [ayudante de docencia en la UNS](https://servicios.uns.edu.ar/wwwuns/personal/fichas/ficha.asp?a_=G1N4=7ID=16): Técnicas de Diseño Digital y Fundamentos de Redes de Datos.",
+        "en": "I started as a [teaching assistant at UNS](https://servicios.uns.edu.ar/wwwuns/personal/fichas/ficha.asp?a_=G1N4=7ID=16): Digital Design Techniques and Fundamentals of Data Networks."
+      }
+    },
+    {
+      "date": "2024-09",
+      "type": "paper",
+      "text": {
+        "es": "Presentamos “Detection of myocardial infarction using multi-lead ECG and a deep CNN model” en el VII Congreso Internacional en Inteligencia Ambiental, Ingeniería de Software y Salud Electrónica y Móvil (IEEE AmITIC 2024), en Panamá. [IEEE Xplore →](https://ieeexplore.ieee.org/document/10747607)",
+        "en": "We presented “Detection of myocardial infarction using multi-lead ECG and a deep CNN model” at the 7th International Congress on Ambient Intelligence, Software Engineering and Electronic and Mobile Health (IEEE AmITIC 2024) in Panama. [IEEE Xplore →](https://ieeexplore.ieee.org/document/10747607)"
+      }
+    },
+    {
+      "date": "2024-08",
+      "type": "milestone",
+      "tag": "CONICET",
+      "text": {
+        "es": "Comencé el doctorado en Ingeniería en la UNS con una beca interna doctoral del CONICET.",
+        "en": "I started my PhD in Engineering at UNS with a CONICET doctoral fellowship."
+      }
+    }
+  ]
+}

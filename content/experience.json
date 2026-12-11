@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Docencia y experiencia — Dainier González Romero",
+    "description": "Teaching, professional experience, education and awards of Dainier González Romero: UEM, UNS, CONICET, ETECSA and Universidad de Oriente."
+  },
+  "subtitle": {"es": "Mi recorrido en docencia, investigación e industria.", "en": "My path through teaching, research and industry."},
+
+  "experience": {
+    "title": {"es": "Docencia y experiencia", "en": "Teaching & experience"},
+    "icon": "fas fa-chalkboard-user",
+    "items": [
+      {
+        "start": 2026, "end": "present", "color": "#ff3228",
+        "what": {"es": "Experto invitado · Máster de Formación Permanente en Inteligencia Artificial Aplicada (online)", "en": "Guest expert · Master's in Applied Artificial Intelligence (online)"},
+        "where": "[Universidad Europea de Madrid (UEM)](https://universidadeuropea.com/en/master-artificial-intelligence-online/)",
+        "details": {"es": "Curso 2026/27 · Área de especialización: IA", "en": "2026/27 academic year · Specialization area: AI"}
+      },
+      {
+        "start": 2025, "end": "present", "color": "#1f3a93",
+        "what": {"es": "Ayudante de docencia", "en": "Teaching assistant"},
+        "where": "[Universidad Nacional del Sur (UNS)](https://servicios.uns.edu.ar/wwwuns/personal/fichas/ficha.asp?a_=G1N4=7ID=16)",
+        "details": {"es": "Tecnicatura Universitaria en Sistemas Electrónicos Industriales Inteligentes · Técnicas de Diseño Digital · Fundamentos de Redes de Datos", "en": "Intelligent Industrial Electronic Systems programme · Digital Design Techniques · Fundamentals of Data Networks"}
+      },
+      {
+        "start": 2024, "end": "present", "color": "#0a7fc2",
+        "what": {"es": "Becario doctoral", "en": "Doctoral fellow"},
+        "where": "CONICET · ICIC (UNS–CONICET) · DIEC"
+      },
+      {
+        "start": 2022, "end": 2024, "color": "#005ba9",
+        "what": {"es": "Especialista en Ciencia, Tecnología y Medio Ambiente", "en": "Science, Technology and Environment Specialist"},
+        "where": {"es": "Empresa de Telecomunicaciones de Cuba S.A. (ETECSA)", "en": "Telecommunications Company of Cuba (ETECSA)"}
+      },
+      {
+        "start": 2017, "end": 2021, "color": "#2e7d32",
+        "what": {"es": "Ayudante de docencia", "en": "Teaching assistant"},
+        "where": "Universidad de Oriente (UO), Cuba",
+        "details": {"es": "Física II · Electrónica Analógica I, II y III", "en": "Physics II · Analog Electronics I, II and III"}
+      }
+    ]
+  },
+
+  "education": {
+    "title": {"es": "Formación", "en": "Education"},
+    "icon": "fas fa-graduation-cap",
+    "items": [
+      {
+        "start": 2024, "end": "ongoing", "color": "#1f3a93",
+        "what": {"es": "Doctorado en Ingeniería", "en": "PhD in Engineering"},
+        "where": "UNS · ICIC–CONICET",
+        "details": {"es": "Ecosistemas digitales para la IoT cognitiva: las SDN como herramienta de planificación. Dir.: Dr. Rodrigo M. Santos.", "en": "Digital ecosystems for the Cognitive IoT: SDN as a planning tool. Advisor: Dr. Rodrigo M. Santos."}
+      },
+      {
+        "start": 2023, "end": "ongoing", "color": "#2e7d32",
+        "what": {"es": "Maestría en Ingeniería Biomédica", "en": "MSc in Biomedical Engineering"},
+        "where": "UO, Cuba",
+        "details": {"es": "Clasificación de señales sEMG con redes convolucionales sobre imágenes de la transformada wavelet.", "en": "sEMG classification with convolutional networks on wavelet-transform images."}
+      },
+      {
+        "start": 2016, "end": 2021, "color": "#2e7d32",
+        "what": {"es": "Ingeniería en Telecomunicaciones y Electrónica", "en": "BEng in Telecommunications and Electronics"},
+        "where": "UO, Cuba",
+        "details": {"es": "Extracción de características tiempo-frecuencia de EEG para imaginación motora.", "en": "Time-frequency EEG features for motor imagery."}
+      }
+    ]
+  },
+
+  "awards": {
+    "title": {"es": "Premios y distinciones", "en": "Awards"},
+    "items": [
+      {"title": {"es": "2.º lugar, Certamen de Trabajos Estudiantiles", "en": "2nd place, Student Paper Contest"}, "where": "CIITI 2025"},
+      {"title": {"es": "Distinción y reconocimiento, Fórum de Ciencia y Técnica", "en": "Distinction, Science and Technology Forum"}, "where": "ETECSA, 2022"},
+      {"title": {"es": "Premio Provincial CITMA", "en": "CITMA Provincial Award"}, "where": {"es": "Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA), 2021", "en": "Ministry of Science, Technology and Environment (CITMA), 2021"}},
+      {"title": {"es": "Premio al Mérito Científico", "en": "Scientific Merit Award"}, "where": "UO, 2021"}
+    ]
+  }
+}

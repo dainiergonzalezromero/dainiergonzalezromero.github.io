@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "Dainier González Romero — IoT, Real-Time Systems & AI",
+    "description": "Dainier González Romero: PhD Candidate in Engineering at Universidad Nacional del Sur and CONICET Doctoral Fellow. Research on Cognitive IoT, Software-Defined Networks, Real-Time Scheduling in the Edge–Fog–Cloud continuum and Machine Learning and Deep Learning for Medicine.",
+    "og_description": "PhD Candidate in Engineering (UNS–CONICET). Cognitive IoT, Doftware-Defined Networks, Real-Time Scheduling and Machine Learning and Deep Learnign for Medicine."
+  },
+
+  "schema": {
+    "jobTitle": "PhD Candidate in Engineering, CONICET Doctoral Fellow",
+    "affiliation": [
+      {"@type": "CollegeOrUniversity", "name": "Universidad Nacional del Sur", "url": "https://www.uns.edu.ar/"},
+      {"@type": "Organization", "name": "Instituto de Ciencias e Ingeniería de la Computación (ICIC, UNS–CONICET)", "url": "https://icic.conicet.gov.ar/"},
+      {"@type": "CollegeOrUniversity", "name": "Universidad Europea de Madrid", "url": "https://universidadeuropea.com/"}
+    ],
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad de Oriente"},
+    "knowsAbout": ["Internet of Things", "Software-Defined Networks", "Real-Time Scheduling", "Machine learning", "Deep learning", "Biomedical Engineering"]
+  },
+
+  "hero": {
+    "eyebrow": {"es": "Investigador · Doctorando en Ingeniería · Docente en IA", "en": "Researcher · PhD candidate in Engineering · AI lecturer"},
+    "first_name": "Dainier",
+    "last_name": "González Romero",
+    "interests": {
+      "es": "IoT Cognitiva · Redes Definidas por Software · Planificación de Tiempo Real en Edge–Fog–Cloud · Optimización · Machine Learning y Deep Learning aplicados a la medicina",
+      "en": "Cognitive IoT · Software-Defined Networks · Real-Time Scheduling in the Edge–Fog–Cloud continuum · Optimization · Machine Learning and Deep Learning for medicine"
+    },
+    "affiliations": [
+      {"name": "Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)", "url": "https://www.conicet.gov.ar/", "logo": "assets/img/logos/conicet.png", "alt": "CONICET", "color": "#0a7fc2"},
+      {"name": "Universidad Nacional del Sur (UNS)", "url": "https://www.uns.edu.ar/", "logo": "assets/img/logos/uns.png", "alt": "UNS", "color": "#1f3a93"},
+      {"name": "Instituto de Ciencias e Ingeniería de la Computación (ICIC, UNS–CONICET)", "url": "https://icic.conicet.gov.ar/", "logo": "assets/img/logos/icic.webp", "alt": "ICIC", "color": "#4b9a3a"},
+      {"name": "Universidad Europea de Madrid (UEM)", "url": "https://universidadeuropea.com/en/master-artificial-intelligence-online/", "logo": "assets/img/logos/uem.svg", "alt": "UEM", "color": "#ff3228", "wide": true}
+    ],
+    "buttons": [
+      {"url": "publications.html", "icon": "fas fa-file-lines", "label": {"es": "Publicaciones", "en": "Publications"}, "primary": true},
+      {"url": "projects.html", "icon": "fas fa-code", "label": {"es": "Proyectos", "en": "Projects"}},
+      {"url": "#contact", "icon": "fas fa-envelope", "label": {"es": "Contacto", "en": "Contact"}}
+    ],
+    "initials": "DG"
+  },
+
+  "about": {
+    "title": {"es": "Sobre mí", "en": "About me"},
+    "paragraphs": [
+      {
+        "es": "Soy Ingeniero en Telecomunicaciones y Electrónica y doctorando en Ingeniería en la [Universidad Nacional del Sur (UNS)](https://www.uns.edu.ar/), en Bahía Blanca, Argentina, con una beca doctoral del [Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)](https://www.conicet.gov.ar/). Trabajo en el Grupo de Sistemas de Tiempo Real del [Instituto de Ciencias e Ingeniería de la Computación (ICIC, UNS–CONICET)](https://icic.conicet.gov.ar/) y del Departamento de Ingeniería Eléctrica y Computadoras (DIEC) de la UNS, bajo la dirección del Dr. Rodrigo M. Santos.",
+        "en": "I am a Telecommunications and Electronics Engineer and a PhD candidate in Engineering at [Universidad Nacional del Sur (UNS)](https://www.uns.edu.ar/) in Bahía Blanca, Argentina, funded by a doctoral fellowship from the [National Scientific and Technical Research Council (CONICET)](https://www.conicet.gov.ar/). I work in the Real-Time Systems Group of the [Institute for Computer Science and Engineering (ICIC, UNS–CONICET)](https://icic.conicet.gov.ar/) and the Department of Electrical and Computer Engineering (DIEC) at UNS, advised by Dr. Rodrigo M. Santos."
+      },
+      {
+        "es": "Mi tesis aborda el **diseño de ecosistemas digitales para la IoT cognitiva**, usando las **redes definidas por software** como herramienta de planificación: desde agentes de IA que ajustan la calidad de servicio de redes WiFi hasta modelos de optimización que deciden dónde y cuándo ejecutar las tareas de tiempo real en la nube.",
+        "en": "My thesis is about **designing digital ecosystems for the Cognitive IoT**, using **software-defined networks** as a planning tool: from AI agents that tune the quality of service of WiFi networks to optimization models that decide where and when the real-time tasks of an application run in the cloud."
+      },
+      {
+        "es": "Me apasiona la **aplicación de la ingeniería en la medicina**, en especial con **Machine Learning y Deep Learning**: he trabajado en el procesamiento de señales EEG, sEMG y ECG, en la detección de infarto de miocardio con redes convolucionales, en interfaces cerebro-computadora y en exoesqueletos para rehabilitación. También he trabajado en agricultura de precisión con IoT.",
+        "en": "I am passionate about **applying engineering to medicine**, especially with **Machine Learning and Deep Learning**: I have worked on EEG, sEMG and ECG signal processing, myocardial infarction detection with convolutional networks, brain-computer interfaces and rehabilitation exoskeletons. I have also worked on precision agriculture with IoT."
+      },
+      {
+        "es": "Además, soy docente en la UNS y experto invitado en el Máster de Formación Permanente en Inteligencia Artificial Aplicada de la [Universidad Europea de Madrid (UEM)](https://universidadeuropea.com/en/master-artificial-intelligence-online/).",
+        "en": "I also teach at UNS and I am a guest expert in the Master's in Applied Artificial Intelligence at [Universidad Europea de Madrid (UEM)](https://universidadeuropea.com/en/master-artificial-intelligence-online/)."
+      }
+    ],
+    "facts": [
+      {"label": {"es": "Posición actual", "en": "Current position"}, "value": {"es": "Becario Doctoral CONICET · ICIC (UNS–CONICET)", "en": "CONICET Doctoral Fellow · ICIC (UNS–CONICET)"}},
+      {"label": {"es": "Docencia", "en": "Teaching"}, "value": {"es": "Además, soy docente en la UNS y experto invitado en el Máster de Formación Permanente en Inteligencia Artificial Aplicada de la [Universidad Europea de Madrid (UEM)](https://universidadeuropea.com/en/master-artificial-intelligence-online/).", "en": "Guest Expert, MSc in Applied AI (UEM) · Teaching Assistant (UNS)"}},
+      {"label": {"es": "Formación", "en": "Education"}, "value": {"es": "Ing. en Telecomunicaciones y Electrónica · Universidad de Oriente (UO), Cuba", "en": "BEng in Telecommunications and Electronics · Universidad de Oriente (UO), Cuba"}},
+      {"label": {"es": "Idiomas", "en": "Languages"}, "value": {"es": "Español (nativo) · Inglés (B1)", "en": "Spanish (native) · English (B1)"}}
+    ]
+  },
+
+  "research": {
+    "title": {"es": "Líneas de investigación", "en": "Research"},
+    "lead": {"es": "Sistemas que sienten, deciden y actúan a tiempo, con recursos limitados.", "en": "Systems that sense, decide and act on time, with limited resources."},
+    "lines": [
+      {
+        "icon": "fas fa-network-wired",
+        "title": {"es": "IoT cognitiva y SDN", "en": "Cognitive IoT & SDN"},
+        "text": {"es": "Redes inalámbricas definidas por software (SDN) que adaptan su calidad de servicio con agentes de IA.", "en": "Software-defined wireless networks (SDN) that adapt their quality of service with AI agents."}
+      },
+      {
+        "icon": "fas fa-heart-pulse",
+        "title": {"es": "Ingeniería y Medicina", "en": "Engineering for medicine"},
+        "text": {"es": "Machine learning y deep learning sobre señales EEG, sEMG y ECG: diagnóstico, interfaces cerebro-computadora y prótesis.", "en": "Machine learning and deep learning on EEG, sEMG and ECG signals: diagnosis, brain-computer interfaces and prostheses."}
+      },
+      {
+        "icon": "fas fa-diagram-project",
+        "title": {"es": "Tiempo Real en la nube", "en": "Real-Time in the cloud"},
+        "text": {"es": "Asignación y planificación de tareas en Edge–Fog–Cloud con programación lineal entera y heurísticas.", "en": "Task allocation and scheduling in the Edge–Fog–Cloud continuum with integer programming and heuristics."}
+      },
+      {
+        "icon": "fas fa-microchip",
+        "title": {"es": "Sistemas Embebidos", "en": "Embedded Systems"},
+        "text": {"es": "Hardware y firmware para exoesqueletos de rehabilitación, IA en el borde y agricultura de precisión.", "en": "Hardware and firmware for rehabilitation exoskeletons, edge AI and precision agriculture."}
+      }
+    ]
+  },
+
+  "contact": {
+    "title": {"es": "Contacto", "en": "Contact"},
+    "heading": {"es": "Ponte en contacto", "en": "Get in touch"},
+    "institute": "Instituto de Ciencias e Ingeniería de la Computación (ICIC, UNS–CONICET)",
+    "department": {"es": "Departamento de Ingeniería Eléctrica y Computadoras (DIEC), Universidad Nacional del Sur (UNS)", "en": "Department of Electrical and Computer Engineering (DIEC), Universidad Nacional del Sur (UNS)"},
+    "address": "San Andrés 800, Campus Palihue · 8000 Bahía Blanca, Argentina",
+    "note": {"es": "Abierto a colaboraciones en IoT, Sistemas de Tiempo Real e Inteligencia Artificial aplicada a la salud.", "en": "Open to collaborations on IoT, Real-Time Systems and Artificial Intelligence for health."},
+    "map_title": "Mapa: San Andrés 800, Bahía Blanca",
+    "map_query": "San Andrés 800, B8000 Bahía Blanca, Provincia de Buenos Aires, Argentina"
+  }
+}

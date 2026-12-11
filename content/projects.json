@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Proyectos — Dainier González Romero",
+    "description": "Open-Source Projects by Dainier González Romero: AI-based QoS for Software-Defined WiFi Networks and Real-Time IoT Task Scheduling in the Edge–Fog–Cloud continuum."
+  },
+  "subtitle": {"es": "Código abierto de mis publicaciones, cada uno con su propia web.", "en": "Open-source code from my papers, each one with its own website."},
+
+  "items": [
+    {
+      "title": "CA-SDWN · WiFi QoS with AI",
+      "kicker": "Future Internet · 2026",
+      "color": "#3d6bb3",
+      "image": "assets/img/projects/ca-sdwn.jpg",
+      "image_alt": "Context-Aware Software-Defined Wireless Networks",
+      "text": {
+        "es": "Un agente inteligente (Random Forest + optimización bayesiana) ajusta en tiempo real los parámetros EDCA de IEEE 802.11e. Reduce hasta un 55 % el retardo y un 44 % la pérdida de paquetes en simulaciones NS-3.",
+        "en": "An intelligent agent (Random Forest + Bayesian optimization) tunes IEEE 802.11e EDCA parameters on the fly. It cuts delay by up to 55% and packet loss by 44% in NS-3 simulations."
+      },
+      "chips": ["NS-3", "C++", "Python", "Machine Learning"],
+      "web": "https://dainiergonzalezromero.github.io/WiFi-QoS-NS3/",
+      "code": "https://github.com/dainiergonzalezromero/WiFi-QoS-NS3",
+      "paper": "https://doi.org/10.3390/fi18030162"
+    },
+    {
+      "title": "RT-IoT Scheduler",
+      "kicker": "Preprint · 2026",
+      "color": "#e9711c",
+      "image": "assets/img/projects/rt-iot.jpg",
+      "image_alt": "Allocation and scheduling of real-time IoT tasks in Edge, Fog and Cloud",
+      "text": {
+        "es": "Modelo de programación lineal entera, solución exacta con CPLEX y una heurística en C++ para asignar y planificar las tareas de sistemas IoT de tiempo real en Edge, Fog y Cloud. Escala hasta 3.000 tareas.",
+        "en": "Integer linear programming model, exact solution with CPLEX and a C++ heuristic to allocate and schedule the tasks of real-time IoT systems across Edge, Fog and Cloud. Scales up to 3,000 tasks."
+      },
+      "chips": ["ILP", "CPLEX", "C++", "Heuristics"],
+      "web": "https://dainiergonzalezromero.github.io/Digital-Twin-Task-Scheduler/",
+      "code": "https://github.com/dainiergonzalezromero/Digital-Twin-Task-Scheduler"
+    }
+  ]
+}
